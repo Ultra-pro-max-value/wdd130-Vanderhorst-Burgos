@@ -81,3 +81,80 @@ footer {
     border: 5px solid black;
     text-align: center;
 }
+
+/* quiz.html */
+
+#header-text{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    margin: 20px 45px 20px 20px;
+}
+
+#header-text h1{
+    grid-column: 1/3;
+    font-family: arial bold, arial;
+    font-size: 32px;
+    text-align: center;
+}
+
+#header-text p{
+    grid-column: 1/3;
+    grid-row: 2/3;
+    font-family: arial;
+    font-size: 16px;
+    text-align: center;
+}
+
+#rabbits {
+    grid-column: 1/2;
+    grid-row: 3/4;
+    width: 100%;
+    border: 5px solid #326C70;
+    margin-right: 15px;
+}
+
+#coackatiel {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    width: 100%;
+    border: 5px solid #326C70;
+    margin-left: 15px;
+}
+
+#quiz {
+    border: 5px solid #326C70;
+    margin: 20px;
+    text-align: center;
+    font-family: arial;
+    font-size: 16px;
+}
+
+input[type=button], input[type=submit], input[type=reset] {
+  background-color: #322e24;
+  border: none;
+  color: white;
+  margin: 10px;
+}
+
+#compare-pets-button {
+    display: grid;
+    margin: 20px;
+    font-family: arial;
+    font-size: 16px;
+    text-align: center;
+}
+
+#compare-pets-button a {
+    text-decoration: none;
+    color: #326C70;
+    font-family: arial bold, arial;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+    #rabbits, #coackatiel {
+        display: flex;
+        flex-direction: column;
+    }
+}
