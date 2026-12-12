@@ -4,9 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        header{
+            background: #244D3E;
+            padding: 20px;
+        
+        }
+        header img{
+            height: auto;
+            width: 300px;
+            
+        }
+        body{
+            background: #326C70 ;
+        }
+
+        nav{
+            display: flex;
+            width: 100%;
+            justify-content: flex-end;
+            font-size: 32px;
+            
+        }
+
+        nav a{
+            color: #E9B65B;
+            flex: 0.25;
+            
+            
+        }
+
+
+        #intro h1{
+        color:#E9B65B;
+        }
+
+        #intro p{
+            color: #E9B65B;
+            font-size: 14pt;
+            max-width: 300px;
+            
+        }
+
+        #table {
+        padding: 20px;
+        background-color: #244D3E;
+        color: black;
+        font-size: 16pt;
+        border-radius: 20px;    
+        }
+        
+        table{
+            width: 70%;
+            margin: 0 auto;
+            line-height: 200%;
+            color: #E9B65B;
+            margin-bottom: 30px;
+            
+        }
+        th{
+            background-color: #244D3E  ;
+            color:#E9B65B;
+            font-size: 26pt;
+            
+        }
+        
+        #disclosure {
+        background-color:#244D3E;
+        border-radius: 20px;
+        color:#E9B65B;
+        margin-top: 50px;
+        }
+
+        #disclosure h2 {
+        margin-top: 0;
+        }
+
+        #disclosure p {
+        line-height: 2;
+        color:#E9B65B;
+        }
+
+        #disclosure a {
+        display: inline-block;
+        color: #FAF7F0;
+        margin-right: 15px;
+        margin-bottom: 10px;
+        }
+        footer{
+            background-color:#FAF7F0;
+            padding: 50px;
+            border-radius: 20px;
+            margin-top: 50px;
+        }
+
+        footer a{
+            
+            color:black;
+            font-size: 12pt;
+    
+        }
+        .fish{
+            border-radius: 30px;
+            border: 5px #E9B65B solid;
+        }
+        .lizard{
+            border-radius: 30px;
+            border: 5px #E9B65B solid;
+        }
+    </style>
+
+
+
+
 </head>
 <body>
-    <header id="menue">
+    <header>
         <img src="images/PetCompass_logo.png" alt="PetCompass_logo">
          <nav>
             <a href="index.html">Home</a>
@@ -14,13 +127,26 @@
             <a href="compare.html">Compare Pets</a>
          </nav> 
     </header>
+    
+    
     <main>
         <div id="intro">
             <h1>Compare Before You Commit</h1>
         <P>A pet can fit your interests while still needing more space, time, or specialist care than you expect. Use this comparison to understand the everyday differences. Select two options and review their needs side by side</P>
-        <img src="images/LiZarD.png" alt="Gargoyle gecko with a curled tail">
-        <img src="images/fish.png" alt="Fish in a planted aquarium">
         </div>
+        
+        
+        
+            <img class="lizard" src="images/LiZarD.png" alt="lizard">
+    
+        
+        
+            <img class="fish" src="images/fish.png" alt="fish">
+        
+
+        
+       
+       
 
         <div id="table">
             <table>
@@ -97,7 +223,7 @@
         </div>
     </main>
     <footer>
-        PetCompass
+        &copy;PetCompass
         <a href="index.html">Home</a>
         <a href="quiz.html">Find Your Pet</a>
         <a href="compare.html">Compare Pets</a> 
